@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Your Research Journal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <img src="logo.png" class="logo">
+  <h1>Your Research Journal</h1>
+</header>
+
+<div class="counter" id="counter">Visits: <span id="count">0</span></div>
+
+<script>
+// Hidden counter logic (local only)
+let c = localStorage.getItem('visitCount') || 0;
+c++;
+localStorage.setItem('visitCount', c);
+document.getElementById('count').innerText = c;
+</script>
+
+</body>
+</html>
